@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dark Window Browser (Demo)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="window">
+    <div class="titlebar">Dark Browser — Demo</div>
+    <main class="content">
+      <iframe id="view" sandbox="allow-scripts allow-forms allow-same-origin" src="about:blank"></iframe>
+    </main>
+
+    <div class="bottom-bar" id="bottomBar">
+      <div class="left">
+        <button id="backBtn" title="Back">◀</button>
+        <button id="forwardBtn" title="Forward">▶</button>
+        <button id="reloadBtn" title="Reload">⟳</button>
+        <button id="homeBtn" title="Home">🏠</button>
+      </div>
+
+      <div class="tabs" id="tabs"></div>
+
+      <form id="navForm" class="nav" autocomplete="off">
+        <input id="urlInput" placeholder="enter URL (https://...) or about:blank" spellcheck="false">
+        <button id="goBtn">Go</button>
+      </form>
+
+      <div class="right">
+        <button id="newTabBtn" title="New Tab">＋</button>
+        <button id="menuBtn" title="Menu">☰</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
